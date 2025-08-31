@@ -1,11 +1,6 @@
 package acuario
 
 fun construirAcuario() {
-    val miAcuario = Acuario()
-    miAcuario.imprimirTamano()
-    miAcuario.alto = 60
-    miAcuario.imprimirTamano()
-
     val acuario1 = Acuario()
     acuario1.imprimirTamano()
 
@@ -18,9 +13,14 @@ fun construirAcuario() {
     val acuario4 = Acuario(ancho = 25, alto = 35, largo = 110)
     acuario4.imprimirTamano()
 
+    val acuario5 = Acuario()
+    acuario5.alto = 31
+    acuario5.imprimirTamano()
+    println("Volumen: ${acuario5.volumen} l")
+    acuario5.imprimirTamano()
+
     val acuario6 = Acuario(numeroDePeces = 29)
     acuario6.imprimirTamano()
-    println("Volumen: ${acuario6.ancho * acuario6.largo * acuario6.alto / 1000} l")
 
     val acuario7 = Acuario(numeroDePeces = 29)
     acuario7.imprimirTamano()
@@ -34,6 +34,18 @@ fun construirAcuario() {
     miTorre.imprimirTamano()
 }
 
+fun crearPeces() {
+    val tiburon = Tiburon()
+    val pezPayaso = PezPayaso()
+
+    println("Tiburón color: ${tiburon.color}")
+    tiburon.comer()
+
+    println("Pez Payaso color: ${pezPayaso.color}")
+    pezPayaso.comer()
+}
+
 fun main() {
     construirAcuario()
+    crearPeces()
 }
