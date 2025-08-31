@@ -1,0 +1,4 @@
+package codelab
+
+class Dado {
+}
